@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/v/release/ImShimao/ValorantConfigManager?color=ff4655&label=version" alt="Version">
   <img src="https://github.com/ImShimao/ValorantConfigManager/actions/workflows/tests.yml/badge.svg" alt="Tests">
-  <img src="https://img.shields.io/github/license/ImShimao/ValorantConfigManager?color=ff4655" alt="Licence">
+  <img src="https://img.shields.io/badge/licence-tous%20droits%20r%C3%A9serv%C3%A9s-lightgrey" alt="Tous droits réservés">
   <img src="https://img.shields.io/github/downloads/ImShimao/ValorantConfigManager/total?color=ff4655" alt="Téléchargements">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0f1923" alt="Windows">
 </p>
@@ -132,4 +132,4 @@ et Riot Games sont des marques de Riot Games, Inc.
 
 ## Licence
 
-[MIT](LICENSE) © 2026 ImShimao
+© 2026 ImShimao. Tous droits réservés : le code est visible pour être lu, pas pour être repris ([licence](LICENSE)).
